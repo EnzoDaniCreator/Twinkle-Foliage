@@ -17,12 +17,6 @@
 
 ---
 
-## 📸 Screenshots
-*(Adicione aqui os links das suas imagens após subir na aba Issues ou na pasta do repositório)*
-> **Tip:** Drag and drop your screenshots directly into the GitHub README editor to automatically generate the image links!
-
----
-
 ## 📥 How to Install
 1. Go to the [**Releases**](../../releases) page on the right side of this repository.
 2. Download the latest `Twinkle_Foliage.zip` file.
