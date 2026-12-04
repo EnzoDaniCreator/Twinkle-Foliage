@@ -25,9 +25,11 @@
 
 ## 📥 How to Install
 1. Go to the [**Releases**](../../releases) page on the right side of this repository.
-2. Download the latest `Twinkle_Foliage.mcpack` file.
-3. Open/double-click the downloaded file to automatically import it into **Minecraft Bedrock**.
-4. In Minecraft, go to **Settings > Global Resources** (or edit your world's Resource Packs) and activate **Twinkle Foliage**.
+2. Download the latest `Twinkle_Foliage.zip` file.
+3. extract the zip file
+4. open the folder
+5. Open/double-click the downloaded file to automatically import it into **Minecraft Bedrock**.
+6. In Minecraft, go to **Settings > Global Resources** (or edit your world's Resource Packs) and activate **Twinkle Foliage**.
 
 ---
 
